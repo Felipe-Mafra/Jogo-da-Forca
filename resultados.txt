@@ -1,0 +1,15 @@
+Felipe Mafra, Palavra: PAREDE, Ganhou
+Felipe Mafra, Palavra: NOTEBOOK, Perdeu
+Felipe Mafra, Palavra: AUTOMOBILISMO, Ganhou
+Felipe Mafra, Palavra: MESA, Ganhou
+Felipe Mafra, Palavra: COMPUTADOR, Perdeu
+Julia Carolina, Palavra: LIVRO, Ganhou
+Julia Carolina, Palavra: ESPELHO, Ganhou
+Julia Carolina, Palavra: HIDRATANTE, Perdeu
+Julia Carolina, Palavra: PERFUME, Ganhou
+Vitor de Oliveira, Palavra: PERFUME, Ganhou
+Vitor de Oliveira, Palavra: MESA, Ganhou
+Vitor de Oliveira, Palavra: GARRAFA, Perdeu
+Sergio Pereira, Palavra: PAREDE, Perdeu
+Maura, Palavra: ESPELHO, Ganhou
+Ana Clara, Palavra: GARRAFA, Ganhou
